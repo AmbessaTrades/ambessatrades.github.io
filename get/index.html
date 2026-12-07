@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#1C2A4D">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#E4EBF6">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1A2645">
   <meta name="color-scheme" content="light dark">
   <meta name="description" content="AfriFluent for Android: speak African languages from your own life, starting with Kiswahili (Kenya).">
   <title>AfriFluent for Android</title>
@@ -11,16 +12,17 @@
   <style>
     @font-face { font-family: 'Onest'; src: url('../assets/onest-v1-B1WfmGjH.woff2') format('woff2'); font-weight: 400 800; font-display: swap; }
     :root {
-      --dye: #1C2A4D; --dye-2: #283A66; --on-dye: #F2F4F6; --on-dye-2: #B9C3DA; --chalk: #8E9CC0;
+      --dye: #E4EBF6; --dye-2: #D4DFF0; --dye-line: #C2CFE4; --on-dye: #141A2C; --on-dye-2: #3B4866; --chalk: #44567C;
       --ground: #F2F4F6; --ground-2: #E6EAEF; --ink: #141A2C; --ink-2: #3E4760; --ink-3: #59617A;
-      --line: #CDD3DD; --saffron: #F2A516;
+      --line: #CDD3DD; --saffron: #A86300;
       --leaf: 6px 20px 6px 20px;
       color-scheme: light;
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --ground: #0E1424; --ground-2: #151D33; --ink: #ECEFF5; --ink-2: #BAC2D4; --ink-3: #9AA3BA;
-        --line: #2A3450; --dye: #1A2645; color-scheme: dark;
+        --line: #2A3450; --dye: #1A2645; --dye-2: #24335A; --dye-line: #2A3450;
+        --on-dye: #ECEFF5; --on-dye-2: #B9C3DA; --chalk: #7F8DB2; --saffron: #F5B03A; color-scheme: dark;
       }
     }
     *, *::before, *::after { box-sizing: border-box; }
@@ -30,7 +32,7 @@
       font-family: 'Onest', -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
-    .band { background: var(--dye); color: var(--on-dye); padding: calc(env(safe-area-inset-top, 0px) + 44px) 20px 32px; }
+    .band { background: var(--dye); color: var(--on-dye); border-bottom: 1px solid var(--dye-line); padding: calc(env(safe-area-inset-top, 0px) + 44px) 20px 32px; }
     .wrap { max-width: 480px; margin: 0 auto; }
     .icon { display: block; width: 96px; height: 96px; border-radius: 24px; outline: 1.5px solid var(--dye-2); }
     h1 { margin: 20px 0 4px; font-size: 40px; line-height: 1.05; font-weight: 800; letter-spacing: -.025em; }
@@ -76,7 +78,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
         <span>Download for Android</span>
       </a>
-      <p class="under">Version <span data-version>0.3.1</span>. No account, no ads.</p>
+      <p class="under">Version <span data-version>0.4.0</span>. No account, no ads.</p>
       <p class="under">One file for every Android phone (Android 5 and up).</p>
       <p class="chrome" hidden data-chrome><span>Download stuck? Try Chrome.</span> <a href="intent://ambessatrades.github.io/get/#Intent;scheme=https;package=com.android.chrome;end">Open in Chrome</a></p>
     </div>
@@ -84,10 +86,11 @@
   <main class="wrap">
     <h2>What’s new</h2>
     <ul>
-        <li>A nudge when it’s time: one in the morning, one in the evening, none once today is done. Turn it off in Settings.</li>
-        <li>Your teacher can see when you’re practising, and gets a short note.</li>
-        <li>The app keeps the whole course on your phone, so it plays with no internet.</li>
-        <li>The Android download works in every browser.</li>
+        <li>Four Kenyan voices take turns as you practise, and each person in a conversation keeps their own.</li>
+        <li>Listen now has one steady player across Soak, Shadow, Anticipate, Dialogues and Answer, with 1-hour and 1½-hour sets.</li>
+        <li>Phrasebook adds a built-in offline Translator with word-by-word parts and regional wordings across Kenya and Tanzania.</li>
+        <li>See the words your phone hears live while you speak, without slowing practice down.</li>
+        <li>Settings is quieter and reordered around Voice, Region and your day, with stepped-up reminders if you are away for two days.</li>
     </ul>
     <details>
       <summary><span>If your phone asks</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
